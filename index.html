@@ -1,587 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <title>Om Bagul Portfolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <link rel="stylesheet" href="css/aos.css">
-
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-
-
-
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b14">
+<meta name="description" content="Om Bagul — AI, Machine Learning, Data Science and Big Data Engineering portfolio.">
+<meta property="og:title" content="Om Bagul | AI & Data Engineer">
+<meta property="og:description" content="Building intelligent systems with data, machine learning and generative AI.">
+<title>Om Bagul — AI · ML · Data Engineering</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-
-/*======================================
-//--//-->   ABOUT
-======================================*/
-
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
-
-.about-mf .about-img img {
-  margin-left: 10px;
-}
-
-
-.skill-mf .progress {
-  /* background-color: #cde1f8; */
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
-
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: #ffbd39;
-}
-
-
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
-}
-
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
-
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
-
-
-/* project image zoom effect */
-
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
-}
-
-.zoom-effect:hover {
-  transform: scale(1.1);
-}
-
-
+:root{--bg:#080b14;--panel:#101625;--panel2:#131d2e;--text:#edf3ff;--muted:#91a0b8;--line:#243149;--cyan:#6ee7f9;--violet:#a78bfa;--lime:#b8f28b;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.mono{font-family:"DM Mono",monospace;color:var(--cyan);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.gridbg{position:fixed;inset:0;pointer-events:none;z-index:-2;background-image:linear-gradient(#24314922 1px,transparent 1px),linear-gradient(90deg,#24314922 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(to bottom,black,transparent 85%)}#particles{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.6}.nav{position:fixed;z-index:20;top:0;left:0;right:0;background:#080b14d9;backdrop-filter:blur(18px);border-bottom:1px solid #24314999}.navin{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.06em;font-size:1.35rem}.brand b{color:var(--cyan)}.links{display:flex;gap:27px;align-items:center;color:var(--muted);font-size:.86rem}.links a:hover,.links a.active{color:var(--cyan)}.navcta,.btn{border:1px solid #456079;border-radius:999px;padding:10px 17px;display:inline-flex;gap:9px;align-items:center;font-size:.85rem;transition:.25s}.navcta:hover,.btn:hover{background:var(--cyan);color:#071019;border-color:var(--cyan);transform:translateY(-2px)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:8px}.hero{min-height:790px;display:grid;align-items:center;padding:145px 0 100px;position:relative}.hero:after{content:"";position:absolute;width:500px;height:500px;border-radius:50%;right:4%;top:15%;background:radial-gradient(circle,#6ee7f91c,transparent 68%);z-index:-1}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}.eyebrow{display:flex;gap:12px;align-items:center;margin-bottom:25px}.pulse{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 16px var(--lime)}h1{font-size:clamp(3.3rem,7vw,6.4rem);line-height:.99;letter-spacing:-.075em;margin:0 0 22px;font-weight:800}h1 .gradient{background:linear-gradient(100deg,var(--cyan),#a5b4fc 55%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{font-size:1.08rem;color:var(--muted);max-width:660px;margin:0 0 30px}.typed{color:var(--cyan);font-family:"DM Mono",monospace;min-height:28px;margin:0 0 18px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn.primary{background:var(--cyan);color:#071019;border-color:var(--cyan);font-weight:800}.btn.secondary{border-color:var(--line);color:var(--text)}.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:43px;color:var(--muted);font-size:.82rem}.hero-meta strong{display:block;color:var(--text);font-size:1.1rem}.orb-wrap{display:grid;place-items:center;min-height:380px;position:relative}.orb{width:min(340px,75vw);aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,#223d5c,#10172a 48%,#080b14 72%);border:1px solid #45607980;box-shadow:inset 0 0 60px #6ee7f91b,0 0 90px #6ee7f915;animation:float 7s ease-in-out infinite}.orb:before,.orb:after{content:"";position:absolute;inset:12%;border:1px solid #6ee7f94a;border-radius:50%;transform:rotateX(68deg) rotateZ(28deg)}.orb:after{inset:2%;transform:rotateY(68deg) rotateZ(-25deg);border-color:#a78bfa55}.orbcore{position:absolute;inset:32%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b8f8ff,#5c91c8 35%,#282d58 72%);box-shadow:0 0 60px #6ee7f977,0 0 120px #a78bfa33}.orbtag{position:absolute;background:#101b2bdc;border:1px solid #334b68;border-radius:10px;padding:8px 12px;font: .72rem "DM Mono";color:var(--cyan);backdrop-filter:blur(8px)}.tag1{top:13%;right:0}.tag2{bottom:16%;left:-5%}.tag3{bottom:4%;right:5%}@keyframes float{50%{transform:translateY(-13px) rotate(3deg)}}section{padding:104px 0}.section-head{margin-bottom:42px;max-width:730px}.section-head h2{font-size:clamp(2rem,4vw,3.3rem);letter-spacing:-.06em;line-height:1.1;margin:12px 0}.section-head p{color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}.panel{background:linear-gradient(145deg,#121b2b,#0d1421);border:1px solid var(--line);border-radius:20px;padding:28px}.panel p{color:var(--muted)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:18px;border:1px solid var(--line);border-radius:14px;background:#0b1220}.fact small{display:block;color:var(--muted);font-size:.72rem}.fact strong{display:block;margin-top:5px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.chip{border:1px solid #34445e;background:#101a2a;color:#c5d5ea;border-radius:999px;padding:7px 11px;font: .72rem "DM Mono"}.skillgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skillbox{border:1px solid var(--line);border-radius:17px;padding:22px;background:#0e1523;transition:.25s}.skillbox:hover,.project:hover,.timeline-card:hover{transform:translateY(-5px);border-color:#5b829d}.skillbox h3{margin:10px 0 7px;font-size:1rem}.skillbox p{color:var(--muted);font-size:.86rem;margin:0}.skill-icon{font-size:1.35rem}.skill-note{font-size:.78rem;color:var(--muted);margin-top:20px}.project-tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.filter{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;font-size:.8rem}.filter.active,.filter:hover{color:#071019;background:var(--cyan);border-color:var(--cyan)}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project{border:1px solid var(--line);background:linear-gradient(145deg,#121b2b,#0b111e);border-radius:18px;padding:24px;transition:.25s;display:flex;flex-direction:column;min-height:300px}.project-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.project-type{font: .7rem "DM Mono";color:var(--cyan);text-transform:uppercase;letter-spacing:.08em}.project h3{font-size:1.25rem;line-height:1.3;letter-spacing:-.035em;margin:17px 0 10px}.project p{font-size:.88rem;color:var(--muted);margin:0 0 18px}.project .chips{margin-top:auto;margin-bottom:18px}.project-link{font-size:.82rem;color:var(--cyan);display:flex;gap:7px;align-items:center}.status{font: .66rem "DM Mono";color:var(--lime);border:1px solid #456b4b;border-radius:999px;padding:5px 8px}.status.private{color:#f6cc87;border-color:#735b35}.timeline{display:grid;grid-template-columns:1fr 1fr;gap:16px}.timeline-card{border:1px solid var(--line);border-radius:17px;padding:24px;background:#0e1523;transition:.25s}.timeline-card .date{font:.72rem "DM Mono";color:var(--cyan)}.timeline-card h3{margin:9px 0 4px;font-size:1.08rem}.timeline-card .org{color:var(--muted);font-size:.86rem}.timeline-card p{color:var(--muted);font-size:.86rem;margin-bottom:0}.edu{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu-card{padding:23px;border:1px solid var(--line);border-radius:16px;background:#0e1523}.edu-card h3{margin:8px 0 4px}.edu-card p{margin:0;color:var(--muted);font-size:.86rem}.journey{border:1px solid #34445e;border-radius:20px;padding:30px;background:linear-gradient(110deg,#122237,#15152b);display:flex;justify-content:space-between;align-items:center;gap:25px}.journey h3{font-size:1.5rem;margin:6px 0}.journey p{color:var(--muted);margin:0}.contactbox{text-align:center;padding:55px 25px;border:1px solid #34445e;border-radius:24px;background:radial-gradient(ellipse at top,#1b3550,#0e1523 70%)}.contactbox h2{font-size:clamp(2rem,5vw,3.6rem);letter-spacing:-.06em;margin:10px 0}.contactbox p{color:var(--muted);margin:0 0 24px}.email{font-family:"DM Mono";color:var(--cyan);font-size:clamp(.9rem,2vw,1.1rem);display:inline-block;margin-top:17px}.footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem}.footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}.cursor{display:inline-block;width:8px;height:1em;background:var(--cyan);vertical-align:middle;margin-left:4px;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}@media(max-width:850px){.hero-grid,.about-grid{grid-template-columns:1fr}.orb-wrap{min-height:300px}.skillgrid{grid-template-columns:repeat(2,1fr)}.links{display:none;position:absolute;top:76px;left:0;right:0;background:#0b1220;padding:20px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.navcta{display:none}.hero{min-height:auto}.journey{align-items:flex-start;flex-direction:column}}@media(max-width:580px){.wrap{width:min(100% - 30px,var(--max))}section{padding:76px 0}.hero{padding-top:125px}.projects,.timeline,.edu,.skillgrid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.orb-wrap{min-height:280px}.orb{width:260px}.hero-meta{gap:18px}.panel{padding:21px}.project{min-height:0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 </style>
-
-
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	  
-	  
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">Om Bagul</a>
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
-
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	  		  <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-			  <li class="nav-item"><a href="#experience-section" class="nav-link"><span>Experience</span></a></li>
-	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-	  <section id="home-section" class="hero">
-		  <div class="home-slider  owl-carousel">
-	       <div class="slider-item ">
-	      	<div class="overlay"></div>
-	         <div class="container">
-	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/b.png);">
-	          	 <div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hello!</span>
-			            <h1 class="mb-4 mt-3">I'm <span>Om Bagul</span></h1>
-
-						<!-- Element to contain animated typing -->
-						<span id="typing-animation"></span>
-
-						<script>
-
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
-
-						// Create an array of typing text
-						const typingTexts = [
-						'Salesforce Administrator ',
-						'Salesforce Developer  ',
-						'CRM Trailblazer ',
-						];
-
-						// Create a function to display the typing animation for a given text
-						function playTypingAnimation(text) {
-						// Loop through each character and add it to the element
-						for (let i = 0; i < text.length; i++) {
-							setTimeout(() => {
-							typingAnimationElement.textContent += text[i];
-							}, i * 200); // Increase the delay to slow down the typing animation
-						}
-
-						// Once the animation is complete, reset the text and start over
-						setTimeout(() => {
-							typingAnimationElement.textContent = '';
-							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-						}, text.length * 200);
-						}
-
-						// Start the typing animation loop
-						playTypingAnimation(typingTexts[0]);
-
-						</script>
-
-						<br>
-						<br>
-			            <h2> AI & Data Science Engineer</h2>
-						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
-						<!-- <br> -->
-			            <p><a href="https://www.linkedin.com/in/omrbagul/" class="btn btn-primary py-3 px-4">LinkedIn</a> 
-							<!-- <a href="https://github.com/rishabhnmishra" class="btn btn-white btn-outline-white py-3 px-4">My works</a></p> -->
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
-		</div>
-    </section>
-
-
-
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container">
-			<div class="row">
-				<div class="row d-flex align-items-stretch">
-				<!-- <div class="row d-flex"> -->
-					<div class="col-md-6 col-lg-5 d-flex">
-						<div class="img-about img d-flex align-items-stretch">
-							<div class="overlay">
-								<div class="row">
-									<div class="col-sm-6 col-md-5">
-									  <div class="about-img">
-										<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="">
-									  </div>
-									</div>
-									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
-									  <div class="about-info">
-										<p><span class="title-s">Name: </span> <span>Om Bagul</span></p>
-										<p><span class="title-s">Job Role: </span> <span>Salesforce Developer</span></p>
-										<p><span class="title-s">Experience: </span> <span>Fresher</span></p>
-										<p><span class="title-s">Address: </span> <span>Nashik, Maharashtra</span></p>
-									  </div>
-									</div>
-								  </div>
-
-								<div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>C</span> <span class="pull-right">95%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>PYTHON</span> <span class="pull-right">75%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>SQL</span> <span class="pull-right">80%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>APEX</span> <span class="pull-right">55%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 55%" aria-valuenow="55" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Linux</span> <span class="pull-right">80%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-						<div class="row justify-content-start pb-3">
-							<div class="col-md-12 heading-section ftco-animate">
-								
-								<h1 class="big">About</h1>
-								<h2 class="mb-4">About Me</h2>
-								
-								<p>Aspiring Salesforce professional with an engineering
-									background, skilled in Salesforce configuration, customization, 
-									data management, and reporting. Proficient in Python and Canva design. 
-									Seeking entry-level Salesforce roles to leverage my technical and creative skills in
-									driving business solutions.</p>
-								<ul class="about-info mt-4 px-md-0 px-2">
-									<li class="d-flex"><span>Profile:</span> <span>Cloud Computing &amp; Data Science</span></li>
-									<li class="d-flex"><span>Domain:</span> <span>IaaS, Paas, SaaS &amp; Serverless</span></li>
-									<li class="d-flex"><span>Education:</span> <span>Bachelor of Engineering</span></li>
-									<li class="d-flex"><span>Language:</span> <span>English, Hindi &amp; Marathi</span></li>
-									<li class="d-flex"><span>Tech Skills:</span>Salesforce CRM, Apex</span></li>
-									<li class="d-flex"><span>Soft Skills:</span> <span>Problem-solving, Communication &amp; Teamwork,</span></li>
-									<li class="d-flex"><span>Interest:</span> <span> Singing, Traveling, Teaching</span></li>
-									
-								</ul>
-							</div>
-						</div>
-
-
-						<div class="counter-wrap ftco-animate d-flex mt-md-3">
-							<div class="text">
-								<p class="mb-4">
-									<span class="number" data-number="5">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
-								</p>
-								<p><a href="https://www.linkedin.com/in/omrbagul/" class="btn btn-primary py-3 px-3">LinkedIn</a></p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-    </section>
-
-
-
-	
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Resume</h1>
-            <h2 class="mb-4">Resume</h2>
-			<p><a href="https://drive.google.com/file/d/1CNjJ7GW4pbhjyimYzICI9VmDSpehN54U/view?usp=sharing" class="btn btn-primary py-3 px-4">Download</a> 
-          </div>
-        </div>
-
-		<div class="row">
-			<h1 class="big-4" id="experience-section" >Experience</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-		<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">JAN 2023-FEB 2023</span>
-						<h2>Internship : Salesforce Admin and Salesforce Developer Modules</h2>
-						<span class="position">Nanostuffs Technologies Private Limited,Pune</span>
-						<p class="mt-4">Nanostuffs, an authorized Salesforce.com Consulting Partner since 2011, has completed over 350 implementations of Salesforce products.
-							<ul>
-								<li>Successfully configured and customized Salesforce Cloud, creating custom objects, fields, workflows, and validation rules to meet business requirements.</li>
-								<li>Proficiently managed data accuracy in Salesforce, generating insightful reports and dashboards, and collaborated with cross-functional teams to improve system efficiency and user experience.</li>
-	
-							</ul>
-						</p>
-					</div>
-				</div>
-
-			
-			</div>
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Education</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-			<div class="row">
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2021-2024</span>
-    					<h2>Bachelor of Engineering</h2>
-							<span >(Artificial Intelligence & Data Science Engineering)<br></span>
-    					<br><span class="position">SNJB's
-							Late Sau. Kantabai Bhavarlalji Jain
-							COLLEGE OF ENGINEERING, Chandwad(Nashik)
-					     </span>
-    					<p class="mt-4">8.30 CGPA | Grade: First class distinction.</p>
-    				</div>
-    			</div>
-
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2019-2020</span>
-    					<h2>Higher Secondary School</h2>
-    					<span class="position"> Vardhaman Jr. College, Malegaon(Nashik)</span>
-    					<p class="mt-4">Percentage : 76.31</p>
-    				</div>
-				</div>
-    		</div>
-
-    		<div class="row justify-content-center mt-5">
-    			<div class="col-md-6 text-center ftco-animate">
-    				<!-- <p><a href="#" class="btn btn-primary py-4 px-5">Download CV</a></p> -->
-    			</div>
-    		</div>
-    	</div>
-    </section>
-
-   
-
-    <section class="ftco-section" id="project-section">
-      <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Projects</h1>
-            <h2 class="mb-4">Projects</h2>
-            <p>Below are the sample Data Analytics projects on SQL, Python, Power BI & ML.</p>
-          </div>
-        </div>
-
-        <div class="row d-flex">
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://www.canva.com/design/DAGCLxBtHlA/5AZ5c2Q6Fb70AYIKqU5IIA/view" class="block-20 zoom-effect" style="background-image: url('images/ab.png');"> </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://www.canva.com/design/DAGCLxBtHlA/5AZ5c2Q6Fb70AYIKqU5IIA/view">STREAMLINED STUDENT CHECK-IN USING FACIAL RECOGNITION TECHNOLOGY</a></h3>
-                <p>Developed a realtime students attendance system using face recognition and Haar cascade algorithms. Integrated advanced filtering techniques (Eigenfaces, Fisherfaces, LBP) to reduce costs and processing
-					time while enhancing data accessibility and user experience.</p>
-              </div>
-            </div>
-          </div>
-
-          
-        </div>
-	<br>
-	
-	  </div>
-    </section>
-
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-      <div class="container">
-		<div class="row d-md-flex align-items-center">
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="20">0</strong>
-                <span>Achievements</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="5">0</strong>
-                <span>Projects</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="500">0</strong>
-                <span>Mentored Students</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="100">0</strong>
-                <span>Cups of Tea</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-	
-	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<!-- <div class="container"> -->
-				<div class="row justify-content-center">
-					<div class="col-md-7 ftco-animate text-center">
-						<h2>More projects on<span> Github  </span> </h2>
-						<div class="heading"> <h4> I love to solve business problems &amp; uncover hidden data stories </h4>
-						<br>
-						<p><a href="https://github.com/omrbagul" class="btn btn-primary py-3 px-5">GitHub</a></p>
-						</div>
-					</div>
-				</div>
-			<!-- </div> -->
-		</div>
-	</section>
-
-
-
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-      <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Contact</h1>
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Below are the details to reach out to me!</p>
-          </div>
-        </div>
-
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<h3 class="mb-4">Address</h3>
-	            <p>	Nashik, Maharashtra</p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel://9689671300">+91 9689671300</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="mailto:info@yoursite.com">ombagul882@gmail.com</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="https://drive.google.com/file/d/169LeCqwahTP8ku-D4_8Gsa9PCOXxcKEf/view?usp=sharing">resumelink</a></p>
-	          </div>
-          </div>
-
-		  <div class="container">
-			<br>
-			<br>
-			<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>Have a<span> Question?  </span> <a href="#" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
-				</div>
-			</div>
-				<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-					  <li class="ftco-animate normal-txt">Find me on  </li>
-					  <li class="ftco-animate"><a href="#"><span class="icon-youtube"></span></a></li>
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/omrbagul/"><span class="icon-linkedin"></span></a></li>  
-					  <li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
-					  <li class="ftco-animate"><a href="#"><span class="icon-facebook"></span></a></li>
-				      <li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li>
-					</ul>
-				<br>
-		   </div>
-   </div>
- </section>
-
-
- 
-	
-    <footer class="ftco-footer ftco-section">
-		<div class="container">
-		  <div class="row">
-			<div class="col-md-12 text-center">
-				<footer>
-					<p>&copy; 2024 Om Bagul. All rights reserved.</p>
-					<p>Designed and Developed by Om Bagul</p>
-					<p>
-						<a href="mailto:ombagul882@gmail.com">Contact Me</a> |
-						<a href="https://www.linkedin.com/in/omrbagul" target="_blank">LinkedIn</a> |
-						<a href="https://github.com/omrbagul" target="_blank">GitHub</a>
-					</p>
-				</footer>
-				
-		</div>
-		  </div>
-		</div>
-	  </footer>
-
-
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-    
-  </body>
-</html>
+</head>
+<body>
+<div class="gridbg"></div><canvas id="particles"></canvas>
+<header class="nav"><div class="wrap navin"><a class="brand" href="#home">OM<span><b>.</b></span></a><nav class="links" id="links"><a href="#about">About</a><a href="#skills">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav><a class="navcta" href="mailto:ombagul882@gmail.com">Let's connect ↗</a><button class="menu" id="menu" aria-label="Open navigation">☰</button></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div>
+<div class="eyebrow mono"><span class="pulse"></span> ENGINEERING INTELLIGENCE FROM DATA</div>
+<h1>Hi, I'm<br><span class="gradient">Om Bagul.</span></h1>
+<div class="typed"><span id="typed"></span><span class="cursor"></span></div>
+<p>I build at the intersection of <strong>AI, machine learning and data engineering</strong> — turning raw information into useful intelligence, practical tools and scalable data workflows.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work <span>↘</span></a><a class="btn secondary" href="https://github.com/omrbagul" target="_blank" rel="noreferrer">GitHub ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/omrbagul/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+<div class="hero-meta"><div><strong>AI · ML</strong><span>Intelligent applications</span></div><div><strong>Big Data</strong><span>Data platforms & pipelines</span></div><div><strong>C-DAC</strong><span>PGCP–BDA · 2026</span></div></div>
+</div><div class="orb-wrap" aria-label="Abstract animated AI network"><div class="orb"><div class="orbcore"></div><span class="orbtag tag1">NEURAL SYSTEMS</span><span class="orbtag tag2">DATA → INSIGHT</span><span class="orbtag tag3">AI / ML / BDA</span></div></div></div></section>
+<section id="about"><div class="wrap"><div class="section-head reveal"><div class="mono">01 / THE THINKING</div><h2>Curious by nature.<br><span class="gradient">Engineer by practice.</span></h2><p>A continuous journey from understanding data to building systems that can learn from it.</p></div><div class="about-grid"><article class="panel reveal"><p>I'm an Artificial Intelligence and Data Science engineering graduate, currently pursuing the <strong>PGCP in Big Data Analytics at C-DAC, Hyderabad</strong>. My interests span machine learning, generative AI, natural language and document intelligence, statistical analysis, and distributed data systems.</p><p>I enjoy learning by building: exploring a problem, understanding the data, choosing the right approach, testing it, and communicating what the result means. My portfolio reflects academic foundations, hands-on projects and ongoing engineering work.</p><div class="chips"><span class="chip">Problem solving</span><span class="chip">Applied learning</span><span class="chip">Data storytelling</span><span class="chip">Continuous improvement</span></div></article><div class="facts reveal"><div class="fact"><small>EDUCATION</small><strong>B.E. AI & Data Science</strong></div><div class="fact"><small>ADVANCED PROGRAM</small><strong>PGCP – Big Data Analytics</strong></div><div class="fact"><small>CORE INTEREST</small><strong>AI & Machine Learning</strong></div><div class="fact"><small>ENGINEERING FOCUS</small><strong>Data & Intelligent Systems</strong></div><div class="fact"><small>DEVELOPMENT</small><strong>Python · Java · SQL</strong></div><div class="fact"><small>OPEN TO</small><strong>Learning & collaboration</strong></div></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="section-head reveal"><div class="mono">02 / TECHNICAL TOOLKIT</div><h2>One ecosystem.<br><span class="gradient">Multiple layers of intelligence.</span></h2><p>A practical toolkit across programming, analytics, machine learning, generative AI and big-data technologies.</p></div><div class="skillgrid">
+<div class="skillbox reveal"><div class="skill-icon">⌘</div><h3>Programming & Data</h3><p>Python, Java, SQL, C, NumPy, Pandas, data structures and data manipulation.</p></div>
+<div class="skillbox reveal"><div class="skill-icon">◉</div><h3>AI & Machine Learning</h3><p>Supervised learning, classification, regression, model evaluation, feature preparation and computer vision foundations.</p></div>
+<div class="skillbox reveal"><div class="skill-icon">✳</div><h3>Generative AI & RAG</h3><p>LLM applications, prompt design, document Q&A, retrieval workflows, Gemini API and LangChain concepts.</p></div>
+<div class="skillbox reveal"><div class="skill-icon">▦</div><h3>Big Data Engineering</h3><p>Hadoop, Spark, Hive, Kafka, HBase, Cassandra and distributed processing concepts.</p></div>
+<div class="skillbox reveal"><div class="skill-icon">◫</div><h3>Statistics & Analytics</h3><p>Descriptive statistics, probability, hypothesis testing, correlation, regression and visualization.</p></div>
+<div class="skillbox reveal"><div class="skill-icon">⌁</div><h3>Tools & Platforms</h3><p>Git, GitHub, Jupyter, VS Code, Streamlit, Linux, Docker and cloud fundamentals.</p></div>
+</div><p class="skill-note">Skills represent a mix of project use, coursework and active learning; depth varies by technology.</p></div></section>
+<section id="projects"><div class="wrap"><div class="section-head reveal"><div class="mono">03 / SELECTED WORK</div><h2>Projects with a<br><span class="gradient">purpose behind the code.</span></h2><p>Explore practical work across generative AI, analytics, computer vision and data engineering. Project status is shown transparently.</p></div><div class="project-tools"><button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="ai">AI & GenAI</button><button class="filter" data-filter="data">Data & Analytics</button><button class="filter" data-filter="vision">Computer Vision</button></div><div class="projects">
+<article class="project reveal" data-category="ai"><div class="project-top"><span class="project-type">Generative AI · Document Intelligence</span><span class="status private">Private repo</span></div><h3>Multilingual Image Intelligence</h3><p>A document-understanding application for English, Hindi and Marathi images/PDFs. Includes Gemini-powered OCR, editable extraction, summarization, translation, structured extraction and document Q&A using a lightweight retrieval baseline.</p><div class="chips"><span class="chip">Python</span><span class="chip">Gemini API</span><span class="chip">Streamlit</span><span class="chip">OCR</span><span class="chip">RAG</span><span class="chip">SQLite</span></div><span class="project-link">CDAC project · Repository is private</span></article>
+<article class="project reveal" data-category="ai data"><div class="project-top"><span class="project-type">Applied AI · Collaborative</span><span class="status">In progress</span></div><h3>CDAC PGCP-BDA — RAG Project</h3><p>Collaborative workspace exploring retrieval-augmented generation, AI/ML and big-data technologies as part of the PGCP-BDA program. The final project scope and implementation evolve with the team.</p><div class="chips"><span class="chip">RAG</span><span class="chip">LLMs</span><span class="chip">Python</span><span class="chip">Big Data</span></div><a class="project-link" href="https://github.com/omrbagul/CDAC-PGCP-BDA-RAG-Project" target="_blank" rel="noreferrer">View repository ↗</a></article>
+<article class="project reveal" data-category="data"><div class="project-top"><span class="project-type">Statistical Analysis · CDAC</span><span class="status">Learning project</span></div><h3>Statistics Analysis</h3><p>A structured collection of PGCP-BDA statistical analytics topics, covering descriptive statistics, probability distributions, hypothesis testing, correlation, regression and visualization.</p><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">SciPy</span><span class="chip">Scikit-learn</span></div><a class="project-link" href="https://github.com/omrbagul/Statistics-Analysis" target="_blank" rel="noreferrer">View repository ↗</a></article>
+<article class="project reveal" data-category="vision ai"><div class="project-top"><span class="project-type">Computer Vision · B.E. Project</span><span class="status">Academic project</span></div><h3>Student Check-In Using Facial Recognition</h3><p>An academic project exploring automated student check-in through facial recognition, with the goal of reducing manual attendance effort and improving identification workflows.</p><div class="chips"><span class="chip">Python</span><span class="chip">AI</span><span class="chip">Computer Vision</span><span class="chip">Facial Recognition</span></div><a class="project-link" href="https://github.com/omrbagul/Student-Check-In-Facial-Recognition" target="_blank" rel="noreferrer">View repository ↗</a></article>
+<article class="project reveal" data-category="data"><div class="project-top"><span class="project-type">Learning Analytics · Python</span><span class="status">Case study</span></div><h3>Online Learning Analytics — OULAD</h3><p>Exploring an online learning dataset to understand student engagement and academic performance through data preparation and analysis.</p><div class="chips"><span class="chip">Python</span><span class="chip">Data Cleaning</span><span class="chip">EDA</span><span class="chip">Analytics</span></div><a class="project-link" href="https://github.com/omrbagul/Python-Case-Study-OULAD" target="_blank" rel="noreferrer">View repository ↗</a></article>
+</div><div class="actions" style="margin-top:25px"><a class="btn secondary" href="https://github.com/omrbagul?tab=repositories" target="_blank" rel="noreferrer">Explore public GitHub repositories ↗</a></div></div></section>
+<section id="experience"><div class="wrap"><div class="section-head reveal"><div class="mono">04 / PROFESSIONAL EXPERIENCE</div><h2>Experience that adds<br><span class="gradient">business context.</span></h2><p>Selected professional experience, presented separately from academic projects.</p></div><div class="timeline">
+<article class="timeline-card reveal"><div class="date">JAN 2025 — JUL 2025</div><h3>Data Research Executive</h3><div class="org">XDBS Worldwide</div><p>Conducted B2B data research using professional business platforms and company information sources. Supported lead research, data validation, CRM updates and structured reporting using spreadsheets.</p></article>
+<article class="timeline-card reveal"><div class="date">JAN 2023 — FEB 2023</div><h3>Salesforce Admin & Developer Intern</h3><div class="org">Nanostuffs Technologies</div><p>Worked on Salesforce configuration and customization concepts, including custom objects, fields, workflow automation, validation rules, data management, reports and dashboards.</p></article>
+</div><p class="skill-note">Experience descriptions are concise summaries. See LinkedIn for the professional profile.</p></div></section>
+<section id="education"><div class="wrap"><div class="section-head reveal"><div class="mono">05 / EDUCATION & LEARNING</div><h2>Strong foundations.<br><span class="gradient">Always moving forward.</span></h2></div><div class="edu">
+<div class="edu-card reveal"><div class="date mono">AUG 2026 — PRESENT</div><h3>PGCP — Big Data Analytics</h3><p>Centre for Development of Advanced Computing (C-DAC), Hyderabad</p><p>Advanced learning across big data, programming, databases, Linux/cloud and analytics.</p></div>
+<div class="edu-card reveal"><div class="date mono">2020 — 2024</div><h3>B.E. — Artificial Intelligence & Data Science</h3><p>SNJB's Late Sau. K. B. Jain College of Engineering, Chandwad · SPPU</p><p>CGPA: 8.32 / 10 · First Class with Distinction</p></div>
+</div><div class="journey reveal" style="margin-top:20px"><div><div class="mono">CURRENT LEARNING DIRECTION</div><h3>From models to production-minded systems.</h3><p>Deepening practical skills in ML, GenAI, distributed data processing and cloud-native engineering.</p></div><a class="btn secondary" href="https://www.linkedin.com/in/omrbagul/" target="_blank" rel="noreferrer">Professional profile ↗</a></div></div></section>
+<section id="contact"><div class="wrap"><div class="contactbox reveal"><div class="mono">06 / START A CONVERSATION</div><h2>Have an interesting<br><span class="gradient">problem to solve?</span></h2><p>For professional opportunities, technical discussions and collaborations, email me.</p><a class="btn primary" href="mailto:ombagul882@gmail.com">Email Om ↗</a><br><a class="email" href="mailto:ombagul882@gmail.com">ombagul882@gmail.com</a></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footerin"><span>© <span id="year"></span> Om Bagul · Built with curiosity and code.</span><span><a href="https://github.com/omrbagul" target="_blank" rel="noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/omrbagul/" target="_blank" rel="noreferrer">LinkedIn</a></span></div></footer>
+<script>
+const phrases=["AI & Machine Learning Engineer","Big Data Analytics Learner","Generative AI Explorer","Python & Data Engineering"];
+let pi=0,ci=0,del=false;const target=document.getElementById("typed");
+function type(){const s=phrases[pi];target.textContent=s.slice(0,ci);if(!del&&ci<s.length){ci++;setTimeout(type,65)}else if(!del){del=true;setTimeout(type,1450)}else if(ci>0){ci--;setTimeout(type,28)}else{del=false;pi=(pi+1)%phrases.length;setTimeout(type,350)}}type();
+document.getElementById("year").textContent=new Date().getFullYear();
+const menu=document.getElementById("menu"),links=document.getElementById("links");menu.addEventListener("click",()=>links.classList.toggle("open"));links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>links.classList.remove("open")));
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");obs.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>obs.observe(el));
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");const f=b.dataset.filter;document.querySelectorAll(".project").forEach(p=>p.style.display=f==="all"||p.dataset.category.split(" ").includes(f)?"flex":"none")}));
+const canvas=document.getElementById("particles"),ctx=canvas.getContext("2d");let w,h,pts=[];function resize(){w=canvas.width=innerWidth;h=canvas.height=innerHeight;pts=Array.from({length:Math.min(65,Math.floor(w/20))},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.24,vy:(Math.random()-.5)*.24}))}addEventListener("resize",resize);resize();function draw(){ctx.clearRect(0,0,w,h);for(let i=0;i<pts.length;i++){let p=pts[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;ctx.fillStyle="#80dff0";ctx.globalAlpha=.45;ctx.beginPath();ctx.arc(p.x,p.y,1.3,0,Math.PI*2);ctx.fill();for(let j=i+1;j<pts.length;j++){let q=pts[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<115){ctx.strokeStyle="#6ee7f9";ctx.globalAlpha=(1-d/115)*.13;ctx.lineWidth=.7;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke()}}}ctx.globalAlpha=1;requestAnimationFrame(draw)}if(!matchMedia("(prefers-reduced-motion: reduce)").matches)draw();
+</script>
+</body></html>
